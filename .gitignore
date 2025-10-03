@@ -31,7 +31,6 @@ MANIFEST
 venv/
 ENV/
 env/
-vnev/
 .ipynb_checkpoints/
 
 # PyTorch model weights
@@ -43,14 +42,10 @@ checkpoints*/
 outputs*/
 runs*/
 
-# Data files
-data/by-nc-sa.md
-data/counts.csv
-data/images.npy
-data/info.txt
-data/labels.npy
-data/patch_info.csv
-data/README.txt
+# Data files (large arrays and datasets)
+*.npy
+*.npz
+*.csv
 
 # Logs and debug
 *.log
@@ -75,7 +70,5 @@ Thumbs.db
 # External repos (local only, not tracked)
 CoNIC/
 
-# Large numpy arrays / data dumps
-*.npy
-*.npz
-*.csv
+# Local virtual environment
+vnev/
