@@ -44,10 +44,10 @@ outputs*/
 runs*/
 
 # Data files (large datasets, not pushed)
+*.npy
 data/images.npy
 data/labels.npy
 data/counts.csv
-patches.npy
 
 # Logs and debug
 *.log
