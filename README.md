@@ -27,6 +27,8 @@ The CoNIC challenge has two subtasks:
 
 ## 📂 Dataset Format
 
+The official CoNIC dataset can be downloaded from the [CoNIC Challenge website](https://conic-challenge.grand-challenge.org/Home/)
+
 Provided dataset (4,981 patches) must be placed under `./data/`:
 
 -   `images.npy` → `[4981, 256, 256, 3]` (RGB uint8 patches)\
