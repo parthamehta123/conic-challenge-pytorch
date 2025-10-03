@@ -1,0 +1,16 @@
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24.4,<2
+pandas>=2.0
+tqdm>=4.66
+Pillow>=10.0
+scipy
+scikit-learn
+pandas
+matplotlib
+seaborn
+tensorboard
+opencv-python
+opencv-contrib-python
+docopt
+albumentations
