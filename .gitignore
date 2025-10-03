@@ -74,3 +74,8 @@ Thumbs.db
 
 # External repos (local only, not tracked)
 CoNIC/
+
+# Large numpy arrays / data dumps
+*.npy
+*.npz
+*.csv
