@@ -44,9 +44,13 @@ outputs*/
 runs*/
 
 # Data files
-data/images.npy
-data/labels.npy
+data/by-nc-sa.md
 data/counts.csv
+data/images.npy
+data/info.txt
+data/labels.npy
+data/patch_info.csv
+data/README.txt
 
 # Logs and debug
 *.log
